@@ -16,4 +16,4 @@ pushing a branch, and opening a pull request on GitHub.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE) for the full text.
